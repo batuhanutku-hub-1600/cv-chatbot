@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Batuhan Utku Nalbant — CV & AI Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <span class="badge">Boğaziçi University • MIS</span>
+      <h1>Batuhan Utku Nalbant</h1>
+      <p class="subtitle">Management Information Systems Undergraduate • Web &amp; Software Developer</p>
+      <p class="location">Bebek, Istanbul, Turkey</p>
+    </header>
+
+    <div class="grid">
+      <section class="cv-column">
+        <div class="card">
+          <h2>About</h2>
+          <p>
+            Management Information Systems undergraduate at Boğaziçi University focused on full-stack web development,
+            database design, and practical AI integrations. Experienced in building clean TypeScript/React applications,
+            REST APIs, and structured technical documentation.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>Education</h2>
+          <div class="item">
+            <div class="item-header">
+              <strong>Boğaziçi University</strong>
+              <span>Istanbul, Turkey</span>
+            </div>
+            <p class="muted">B.A. in Management Information Systems (MIS)</p>
+            <p class="small">Relevant Coursework: Web Application Development (MIS 233), Database Management Systems (MIS 236), Object-Oriented Programming in Python (MIS 132).</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Experience</h2>
+          <div class="item">
+            <div class="item-header">
+              <strong>Public Relations (PR) Agency Intern</strong>
+              <span>2026</span>
+            </div>
+            <p class="muted">Istanbul, Turkey</p>
+            <p class="small">Researched Turkish automotive journalists and business editors, supporting media outreach and press tracking.</p>
+          </div>
+          <div class="item">
+            <div class="item-header">
+              <strong>University Archives Assistant (İŞKUR Gençlik Programı)</strong>
+              <span>2025 – 2026</span>
+            </div>
+            <p class="muted">Boğaziçi University</p>
+            <p class="small">Assisted with institutional record organization, cataloging, and digital documentation workflows.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Selected Projects</h2>
+          <ul class="project-list">
+            <li><strong>Personal CV &amp; Gemini AI Chatbot:</strong> Full-stack Node.js/Express &amp; vanilla JS web app integrating Google Gemini API securely on the server side.</li>
+            <li><strong>Task Manager with Reducer (MIS 233):</strong> React + TypeScript state-driven task app with filtering, undo history, and Vitest unit tests.</li>
+            <li><strong>JS/TS Destructuring Field Guide:</strong> Technical reference covering 12 JavaScript/TypeScript patterns with strict type checking and LaTeX documentation.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Technical Skills</h2>
+          <div class="tags">
+            <span>JavaScript (ES6+)</span>
+            <span>TypeScript</span>
+            <span>React</span>
+            <span>Node.js &amp; Express</span>
+            <span>Python</span>
+            <span>MySQL</span>
+            <span>HTML5 &amp; CSS3</span>
+            <span>Git &amp; GitHub</span>
+            <span>Google Gemini API</span>
+            <span>LaTeX</span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="chat-column">
+        <div class="chat-card">
+          <div class="chat-header">
+            <h2>Ask My AI Assistant</h2>
+            <p>Ask anything about my background, projects, or skills (TR / EN)</p>
+          </div>
+
+          <div id="chat-messages" class="chat-messages">
+            <div class="msg bot">
+              Merhaba! Ben Batuhan'ın yapay zeka asistanıyım. Eğitimi, projeleri veya yetkinlikleri hakkında Türkçe ya da İngilizce soru sorabilirsin.
+            </div>
+          </div>
+
+          <div class="quick-prompts">
+            <button type="button" class="chip" data-q="What projects has Batuhan built?">Projects</button>
+            <button type="button" class="chip" data-q="Batuhan'ın teknik yetkinlikleri neler?">Yetkinlikler</button>
+            <button type="button" class="chip" data-q="Tell me about his education and experience.">Education &amp; Exp</button>
+          </div>
+
+          <form id="chat-form" class="chat-form">
+            <input id="chat-input" type="text" placeholder="Bir soru yazın / Type a question..." required autocomplete="off" />
+            <button type="submit" id="send-btn">Send</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
